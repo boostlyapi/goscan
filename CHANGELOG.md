@@ -1,3 +1,5 @@
+## v1.1.0 - 2026-11-23
+- Stability release: minor fixes and README improvements.
 - 2026-11-23: docs pass: installation commands re-tested
 # Change Log
 All notable changes to this project will be documented in this file.
