@@ -1,3 +1,4 @@
+- 2026-11-30: docs pass: installation commands re-tested
 ## v1.1.0 - 2026-11-23
 - Stability release: minor fixes and README improvements.
 - 2026-11-23: docs pass: installation commands re-tested
