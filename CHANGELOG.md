@@ -1,3 +1,4 @@
+- 2026-12-28: docs: clarified the quick start after user feedback
 ## v1.2.0 - 2026-12-21
 - Maintenance release: reviewed open issues, nothing actionable.
 - 2026-12-14: verified the default configuration works with the current version
